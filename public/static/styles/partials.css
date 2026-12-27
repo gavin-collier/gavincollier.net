@@ -1,4 +1,7 @@
 /* <navbar> */
+#forbar {
+    display: none;
+}
 
 .navbar {
     position: relative;
